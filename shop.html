@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Shop All - SLM HUB</title>
+        <!-- Primary Meta Tags -->
+<meta name="description" content="Browse the SLM HUB Shop. Find the latest football jerseys, premium footwear, gaming controllers, and accessories.">
+<meta name="keywords" content="buy jerseys online, football boots Kenya, gaming accessories, SLM HUB shop">
+
+<!-- Open Graph / Social Media -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://slm-hub.vercel.app/shop.html">
+<meta property="og:title" content="Shop All Products | SLM HUB">
+<meta property="og:description" content="Explore our full catalog of premium gear at SLM HUB.">
+<meta property="og:image" content="https://slm-hub.vercel.app/Meta-tag.png">
+
+<!-- Browser Tab Icon (Favicon) -->
+<link rel="icon" type="image/png" href="favicon.jpeg">
+        
+        <!--Fonts (Fixed the broken link)-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+
+        <!--FontAwesome Icons-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+        <!--Custom CSS-->
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="leaf-shadow-overlay"></div>
+        <div class="container">
+            <!--header-->
+            <header>
+                <div class="logo">SLM HUB</div>
+                <div class="nav-wrapper">
+                    <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+                    <div class="header-icons">
+                        <!-- Replaced Cart with WhatsApp Icon -->
+                        <a href="https://wa.me/254795957955?text=Hi%20SLM%20HUB,%20I%20have%20an%20inquiry." target="_blank" class="header-whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </header>
+
+            <!--Shop Header & Controls-->
+            <div class="shop-top-section">
+                <div class="section-header" style="margin-top: 20px;">
+                    <h2>The Shop</h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <!--Filter Bar (Standardized casing to lowercase for JS to work)-->
+                <div class="shop-controls">
+                    <div class="search-container">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                        <input type="text" id="search-input" placeholder="Search for jerseys, boots, bags...">
+                    </div>
+                    <div class="filter-bar" id="filter-bar">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="jerseys">Jerseys</button>
+                        <button class="filter-btn" data-filter="footwear">Footwear</button>
+                        <button class="filter-btn" data-filter="apparel">Apparel</button>
+                        <button class="filter-btn" data-filter="gaming">Gaming</button>
+                        <button class="filter-btn" data-filter="accessories">Accessories</button>
+                        <button class="filter-btn" data-filter="household">Household</button>
+                    </div>
+                </div>
+            </div>
+
+            <!--Product Grid-->
+            <div class="product-grid" id="product-grid">
+
+                <!--JERSEYS-->
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="COMO.homeKit.jpeg" alt="Como Home Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Como Home Kit 26/27 F.V</h3>
+                        <p class="price">KES 800</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="ManU-kit(PV).jpeg" alt="ManU Third Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>ManU Third Kit 26/27 F.V</h3>
+                        <p class="price">KES 800</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="PumaAC-Milan(away-jersey).jpeg" alt="AC Milan Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>AC Milan Kit 26/27 F.V</h3>
+                        <p class="price">KES 800</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="Barcelona26-27(home-jersey PV).jpeg" alt="Barca Home Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Barca Home Kit 26/27 F.V</h3>
+                        <p class="price">KES 1,500</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="ManCity26-27(Third-Kit).jpeg" alt="Man City Third Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Man City Third Kit 26/27 F.V</h3>
+                        <p class="price">KES 850</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="LiverpoolFC26-27(Third-Kit).jpeg" alt="Liverpool FC Third Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Liverpool FC Third Kit 26/27 F.V</h3>
+                        <p class="price">KES 800</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="ManchesterCity26-27(Away-kit).jpeg" alt="Man City Away Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Man City Away Kit 26/27 F.V</h3>
+                        <p class="price">KES 1,500</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="InterMiami26-27(Third-kit).jpeg" alt="Inter Miami Third Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Inter Miami Third Kit 26/27 F.V</h3>
+                        <p class="price">KES 1,000</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="ArsenalFC26-27(Away-kit).jpeg" alt="Arsenal FC Away Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Arsenal FC Away Kit 26/27 F.V</h3>
+                        <p class="price">KES 1,000</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="ChelseaFC26-27(Third-kit-RV).jpeg" alt="Chelsea FC Third Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Chelsea Third Kit 26/27 R.F.V</h3>
+                        <p class="price">KES 1,200</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="BarcelonaFC26-27(PV-away-kit).jpeg" alt="Barca Away Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Barca Away Kit 26/27 F.V</h3>
+                        <p class="price">KES 1,350</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="BarcelonaFC26-27(PV-thirdjersey).jpeg" alt="Barca Third Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Barca Third Kit 26/27 F.V</h3>
+                        <p class="price">KES 1,350</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="SantosFC12-13(Centenary-thirdkit).jpeg" alt="Santos FC Third Kit">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Santos FC Third Kit F.V</h3>
+                        <p class="price">KES 1,250</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="REAL MADRID.jpeg" alt="Real Madrid Third Kit 26/27">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Real Madrid Third Kit 26/27 F.V</h3>
+                        <p class="price">KES 1,500</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="jerseys">
+                    <div class="shop-img-wrapper">
+                        <img src="KenyaSafari-7s(KenyaRugby-FV).jpeg" alt="Kenya 7s Rugby Kit">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Jerseys</span>
+                        <h3>Kenya 7s Kit F.V</h3>
+                        <p class="price">KES 800</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!--FOOTWEAR-->
+                <div class="shop-card" data-category="footwear">
+                    <div class="shop-img-wrapper">
+                        <img src="MercurialVapor17-superfly.jpg" alt="Nike Vapor Superfly">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Footwear</span>
+                        <h3>Nike Mercurial Vapor 17 Superfly</h3>
+                        <p class="price">KES 3,500</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via whatsapp<i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="footwear">
+                    <div class="shop-img-wrapper">
+                        <img src="NikeMercurialViniJr.jpeg" alt="Nike Vini Jr Boots">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Footwear</span>
+                        <h3>Nike Mercurial Vini Jr latest version</h3>
+                        <p class="price">KES 3,800</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="footwear">
+                    <div class="shop-img-wrapper">
+                        <img src="DoubleBuckle-Sandalslides.jpeg" alt="Double Buckle Sandalslides">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Footwear</span>
+                        <h3>Double Buckle Slides(all colors)</h3>
+                        <p class="price">KES 2,000</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="footwear">
+                    <div class="shop-img-wrapper">
+                        <img src="BlackLeather-Sandalslides.jpeg" alt="BlackLeather Sandalslides">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Footwear</span>
+                        <h3>Black Leather Sandalslides(all colors)</h3>
+                        <p class="price">KES 1,800</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="footwear">
+                    <div class="shop-img-wrapper">
+                        <img src="FendiFeel-Buckleslides.jpeg" alt="Fendi Feel">
+                        <span class="product-tag">New</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Footwear</span>
+                        <h3>Fendi Feel slides (all colors)</h3>
+                        <p class="price">KES 1,800</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!--APPAREL-->
+                <div class="shop-card" data-category="apparel">
+                    <div class="shop-img-wrapper">
+                        <img src="theDonutbagCrochet.jpeg" alt="Donut bag">
+                        <span class="product-tag">Thrifted</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Apparel</span>
+                        <h3>Donut bag</h3>
+                        <p class="price">KES 450</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="apparel">
+                    <div class="shop-img-wrapper">
+                        <img src="CrochetBowBag.jpeg" alt="Crochet Bow Bag">
+                        <span class="product-tag">Thrifted</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Apparel</span>
+                        <h3>Crochet Bow Bag</h3>
+                        <p class="price">KES 350</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="shop-card" data-category="apparel">
+                    <div class="shop-img-wrapper">
+                        <img src="HandMiniFan.jpeg" alt="Fan">
+                        <span class="product-tag">Boxed</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Apparel</span>
+                        <h3>Hand MiniFan</h3>
+                        <p class="price">KES 700</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via whatsapp<i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!--GAMING-->
+                <div class="shop-card" data-category="gaming">
+                    <div class="shop-img-wrapper">
+                        <img src="ExopadV2(frontpaddleAttachment).jpeg" alt="Exo Pad V2">
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Gaming accessories</span>
+                        <h3>Exo Pad V2</h3>
+                        <p class="price">KES 2,200</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!--ACCESSORIES-->
+                <div class="shop-card" data-category="accessories">
+                    <div class="shop-img-wrapper">
+                        <img src="OraimoANC-WirelessHeadphones.jpeg" alt="Oraimo ANC Wireless headphones">
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Accessories</span>
+                        <h3>Oraimo ANC Headphones</h3>
+                        <p class="price">KES 2,500</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="shop-card" data-category="household">
+                    <div class="shop-img-wrapper">
+                        <img src="BasicItems1.jpeg" alt="General items">
+                        <span class="product-tag">Second-hand</span>
+                    </div>
+                    <div class="shop-info">
+                        <span class="category-label">Household</span>
+                        <h3>Fan & (Kitchen/Study)Table</h3>
+                        <p class="price">KES 5,500</p>
+                        <a href="#" class="btn-whatsapp-order" target="_blank">Order via WhatsApp<i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!--Floating Action Button-->
+        <button class="fab" id="scrollTopBtn" title="Go to top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
