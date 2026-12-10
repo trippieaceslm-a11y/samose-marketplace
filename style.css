@@ -690,42 +690,117 @@ h1 {
     margin-top: 5px;
 }
 
-.contact-form {
-    max-width: 600px;
+.contact-card{
+    background-image: 
+      linear-gradient(rgba(18,37,26,0.5),rgba(11,23,16,0.6)),
+      url('Contactus.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 50px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      margin-top: 30px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+}
+
+.contact-text{
+    flex: 1;
+}
+
+.contact-text h3{
+    font-size: 28px;
+    color: white;
+    margin-bottom:15px;
+    font-weight: 800;
+}
+
+.contact-note{
+    font-size: 13px !important;
+    color: white;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(185,242,93,0.1);
+    padding: 8px 15px;
+    border-radius: 50px;
+}
+
+.contact-actions{
     display: flex;
     flex-direction: column;
     gap: 15px;
+    min-width: 320px;
+    position: relative;
+    z-index: 2;
 }
 
-.input-group {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 15px;
+.btn-contact-whatsapp{
+    background: #25D366;
+    color: black;
+    padding: 18px 30px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 15px;
+    text-decoration:none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition:all 0.3s ease;
+    box-shadow: 0 0 20px rgba(37,211,102,0.3);
 }
 
-.contact-form input,
-.contact-form textarea {
-    width: 100%;
-    background: var(--bg-card);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    padding: 15px;
-    border-radius: 10px;
+.btn-contact-whatsapp:hover{
+    background: white;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(37,211,102,0.6);
+}
+
+.btn-contact-whatsapp i{
+    font-size: 20px;
+}
+
+.btn-contact-email{
+    background: rgba(25,255,255,0.05);
     color: white;
-    font-family: var(--font-main);
+    border: 2px solid rgba(255,255,255,0.1);
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: 700;
     font-size: 14px;
-    outline: none;
-    transition: 0.3s;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+}
+.btn-contact-email:hover{
+    border-color: white;
+    background: rgba(255,255,255,0.1);
+    transform: translateY(-3px);
 }
 
-.contact-form input:focus,
-.contact-form textarea:focus {
-    border-color: var(--neon-green);
-    box-shadow: 0 0 10px rgba(185, 242, 93, 0.1);
-}
-
-.contact-form .btn-primary {
-    align-self: flex-start;
-    margin-top: 10px;
+@media(max-width:900px){
+    .contact-card{
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 20px;
+    }
+    .contact-note{
+        justify-content: center;
+    }
+    .contact-actions{
+        width: 100%;
+        min-width: 100%;
+    }
 }
 
 /* --- Floating Action Button --- */
@@ -992,7 +1067,7 @@ h1 {
 }
 
 .bnb-info h3 {
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
     margin-bottom: 5px;
     color: white;
@@ -1019,7 +1094,8 @@ h1 {
 }
 
 .bnb-amenities span {
-    font-size: 11px;
+    font-size: 10px;
+    pad: 4px 8px;
     color: white;
     background: rgba(255, 255, 255, 0.1);
     padding: 5px 10px;
@@ -1406,27 +1482,34 @@ h1 {
 }
 
 .cyber-card {
-    background: var(--bg-card);
-    border: 1px solid rgba(255, 255, 255, 0.05);
-    border-radius: 15px;
-    padding: 25px;
-    transition: 0.3s;
+    background-color: var(--bg-card);
+    background-image: linear-gradient(rgba(18,37,26,0.9),rgba(11,23,16,0.95));
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 30px 25px;
+    transition: all 0.4s cubic-bezier(0.175,0.885,032,1.275);
     display: flex;
     flex-direction: column;
     position: relative;
     text-align: center;
+    overflow: hidden;
+    font-weight: bolder;
 }
 
 .cyber-card:hover {
-    transform: translateY(-5px);
-    border-color: rgba(185, 242, 93, 0.3);
-    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+    transform: translateY(-8px);
+    border-color: rgba(185, 242, 93, 0.5);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6),0 0 20px,rgba(185,242,93,0.15);
 }
 
 .cyber-icon {
     width: 70px;
     height: 70px;
-    background: rgba(185, 242, 93, 0.1);
+    background: rgba(185, 242, 93, 0.15);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -1454,6 +1537,7 @@ h1 {
     font-weight: 700;
     margin-bottom: 10px;
     color: white;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 .cyber-info p {
@@ -1776,11 +1860,17 @@ h1 {
    FOOTER SECTION
    ========================================= */
 .site-footer {
-    background: #060e09;
-    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    background-image: 
+      linear-gradient(rgba(6,14,9,0.95),rgba(6,14,9,0.98)),
+      url('SITEFOOTER.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-top: 1px solid rgba(255,255,255,0.05);
     padding: 60px 40px 20px 40px;
     margin-top: 80px;
-    margin-left: -40px; 
+    margin-left: -40px;
     margin-right: -40px;
     margin-bottom: -20px;
     position: relative;
@@ -2160,12 +2250,75 @@ h1 {
         min-width: 320px;
         scroll-snap-align: start;
         flex-shrink: 0;
+        height: auto;
+        padding-bottom: 20px;
+    }
+    .bnb-info{
+        position: relative;
+        background: linear-gradient(to top,rgba(11,23,16,1)0%,rgba(11,23,16,0.9)100%);
+        margin-top: 200px;
+    }
+
+    /* Polished: 3C Catering Mobile Sizing */
+    .promo-banner {
+        padding: 30px 15px;
+        gap: 20px;
+    }
+    
+    .promo-content h2 {
+        font-size: 28px; 
+    }
+    
+    .promo-content h2 .cursive {
+        font-size: 32px;
+    }
+    
+    .promo-content p {
+        font-size: 13px;
+    }
+    
+    .btn-3c {
+        padding: 14px 20px;
+        font-size: 14px;
+    }
+
+    /* Polished: Review Form Mobile Sizing */
+    .add-review-container {
+        padding: 25px 15px;
+        margin-top: 20px;
+    }
+    
+    .add-review-container h3 {
+        font-size: 18px;
+    }
+    
+    .review-form input,
+    .review-form textarea {
+        padding: 12px;
+    }
+    
+    .review-form .btn-primary {
+        padding: 12px;
     }
 
     .site-footer {
-        padding: 40px 20px 20px 20px;
-        margin-left: -20px;
-        margin-right: -20px;
+        background-image:
+         linear-gradient(rgba(6,14,9,0.6),
+        rgba(6,14,9,0.5)),
+         url('SITEFOOTER.jpeg');
+
+         background-size: cover;
+         background-position: center;
+         background-repeat: no-repeat;
+
+         border-top: 1px solid rgba(255, 255, 255, 0.05);
+          padding: 60px 40px 20px 40px;
+          margin-top: 80px;
+          margin-left: -40px;
+          margin-right: -40px;
+          margin-bottom: -20px;
+          position: relative;
+          z-index: 10;
     }
     .footer-grid {
         grid-template-columns: 1fr;
