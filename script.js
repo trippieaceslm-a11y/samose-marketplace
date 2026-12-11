@@ -179,3 +179,39 @@ function toggleGallery(button){
     const wrapper = button.nextElementSibling;
     wrapper.classList.toggle('open');
 }
+
+// =========================================
+// SCROLL FADE-IN ANIMATIONS
+// =========================================
+document.addEventListener('DOMContentLoaded',() => {
+    const elementsToAnimate = document.querySelectorAll(
+        '.category-card, .promo-banner, .business-ad-banner, .testimonial-card, .add-review-container, .cyber-card, .bnb-card,.site-footer,.about-card,.contact-card'
+    );
+
+    // 2. Add the base 'fade-in-section' class to them
+    elementsToAnimate.forEach(el => {
+        el.classList.add('fade-in-section');
+    });
+
+    // 3. Set up the Intersection Observer
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.15 // Triggers when 15% of the card is visible
+    };
+
+    const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+            }else{
+                entry.target.classList.remove('is-visible')
+            }
+        });
+    }, observerOptions);
+
+    // 4. Tell the observer to watch the elements
+    elementsToAnimate.forEach(el => {
+        observer.observe(el);
+    });
+});
